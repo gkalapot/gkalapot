@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**gkalapot/gkalapot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a senior at the University of Maryland, College Park, double majoring in Computer Science and Physics. My research interests include computational astrophysics, machine learning, and stellar systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research
+
+### Heartbeat Binary Detection and Modeling - NASA Goddard
+
+I worked on identifying and modeling heartbeat binary stars in TESS observations using convolutional neural networks, orbital period searches, and MCMC parameter estimation.
+
+Our research presents a catalog of 688 heartbeat binary candidates identified in TESS data.
+
+- [My Binara code contributions](https://github.com/golmschenk/binara/tree/gioula_dev)
+- [Research paper on arXiv](https://arxiv.org/abs/2611.37910)
+  
